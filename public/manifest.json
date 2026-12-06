@@ -1,0 +1,16 @@
+{
+  "name": "모여라 - 일정 투표 & 더치페이",
+  "short_name": "모여라",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF7",
+  "theme_color": "#FF7E67",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
